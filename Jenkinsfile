@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        APP_NAME = "python-application"
+        APP_NAME = "python-app"
     }
 
     stages {
