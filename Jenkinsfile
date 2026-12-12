@@ -10,8 +10,8 @@ pipeline {
 
         stage('Git Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/python-devops-app.git'
+                git branch: 'master',
+                    url: 'https://github.com/manoj6700/project-repo.git'
             }
         }
 
